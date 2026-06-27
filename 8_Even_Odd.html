@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Even or Odd</h1>
+    <label for="">Enter a Number : </label>
+    <input id="num" type="number" />
+
+    <br /><br />
+
+    <button onclick="even_odd()">Check Even or Odd</button>
+
+    <h1>Output :</h1>
+    <h1 id="output"></h1>
+    <script>
+      function even_odd() {
+        let num = Number(document.getElementById("num").value);
+
+        if (num % 2 == 0) {
+          document.getElementById("output").innerHTML = num + " is Even Number";
+          console.log(num + " is Even Number");
+        } else {
+          document.getElementById("output").innerHTML = num + " is Odd Number";
+          console.log(num + " is Odd Number");
+        }
+      }
+    </script>
+  </body>
+</html>
